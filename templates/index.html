@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leo Paulose</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <nav class="nav" id="navbar">
+    <div class="logo">Leo Paulose</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+    </ul>
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <section id="home" class="hero">
+    <div class="blob blob1"></div>
+    <div class="blob blob2"></div>
+    <div class="blob blob3"></div>
+
+    <div class="hero-container">
+      <div class="hero-content">
+        <h1>Hi, I'm</h1>
+        <h1 class="name-highlight">Leo Paulose</h1>
+        <h2>Freelance Software Developer</h2>
+        <p>
+          B.Tech graduate with 2+ years of programming experience, specializing in software development. Passionate about creating innovative solutions and continuously learning new technologies.
+        </p>
+        <div class="buttons">
+          <button class="liquid-button" onclick="scrollToSection('about')">About Me</button>
+        </div>
+
+      </div>
+
+      <div class="hero-image">
+        <div class="image-container">
+          <img src="{{ url_for('static', filename='assets/image.png') }}" alt="Leo Paulose" class="profile-image">
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator" onclick="scrollToSection('about')">
+      <div class="scroll-arrow">
+        <i data-lucide="chevron-down"></i>
+      </div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <section id="about" class="about-section">
+    <div class="about-container">
+      <div class="section-header">
+        <span class="section-label">About Me</span>
+        <h2 class="section-title">My Journey in Software Development</h2>
+        <p class="section-description">From someone who once doubted their programming abilities to a confident software developer with real-world experience.</p>
+      </div>
+
+      <div class="about-content">
+        <div class="about-text">
+          <div class="about-card">
+            <h3>The Beginning</h3>
+            <p>I started my journey as someone who thought I didn't have the logic or knowledge to write code. However, through dedication and continuous learning, I transformed my perspective and skills.</p>
+            <p>My B.Tech education provided the foundation, but real-world experience at Fleming Embedded and Software Solutions truly shaped my programming expertise.</p>
+          </div>
+          
+          <div class="about-card">
+            <h3>Professional Growth</h3>
+            <p>During my 2 years at Fleming Embedded, I gained extensive knowledge in programming. This experience was pivotal in building my confidence and technical skills.</p>
+            <p>Later, at TechFifo Innovation, I continued to expand my expertise and work on diverse projects that challenged me to grow as a developer.</p>
+          </div>
+        </div>
+
+        <div class="about-image">
+          <div class="image-wrapper">
+            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=600&h=400&q=80" alt="Coding workspace" class="about-img">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="experience-section">
+    <div class="experience-container">
+      <div class="section-header">
+        <span class="section-label">
+          <i data-lucide="briefcase"></i>
+          Experience
+        </span>
+        <h2 class="section-title">Professional Journey</h2>
+        <p class="section-description">Over 2+ years of hands-on experience in software development, from embedded systems to modern web applications.</p>
+      </div>
+
+      <div class="experience-timeline">
+        <div class="experience-card current">
+          <div class="experience-header">
+            <div class="experience-info">
+              <h3>Freelance Software Developer</h3>
+              <h4>Self-Employed</h4>
+            </div>
+            <div class="experience-meta">
+              <span class="employment-type">Freelance</span>
+              <span class="time-period">Present</span>
+              <span class="location">
+                <i data-lucide="map-pin"></i>
+                Remote
+              </span>
+            </div>
+          </div>
+          <p class="experience-description">
+            Currently working as a freelance software developer, delivering custom solutions for various clients across different industries.
+          </p>
+          <div class="key-highlights">
+            <h5>Key Highlights:</h5>
+            <div class="highlights-grid">
+              <div class="highlight-item">
+                <i data-lucide="code"></i>
+                <span>Custom software development</span>
+              </div>
+              <div class="highlight-item">
+                <i data-lucide="users"></i>
+                <span>Client consultation and project management</span>
+              </div>
+              <div class="highlight-item">
+                <i data-lucide="layers"></i>
+                <span>Full-stack web applications</span>
+              </div>
+              <div class="highlight-item">
+                <i data-lucide="settings"></i>
+                <span>Problem-solving and technical consulting</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="experience-card">
+          <div class="experience-header">
+            <div class="experience-info">
+              <h3>Software Developer</h3>
+              <h4>TechFifo Innovation</h4>
+            </div>
+            <div class="experience-meta">
+              <span class="employment-type">Full-time</span>
+              <span class="time-period">Recent</span>
+              <span class="location">
+                <i data-lucide="map-pin"></i>
+                India
+              </span>
+            </div>
+          </div>
+          <p class="experience-description">
+            Contributed to innovative software projects and expanded technical expertise in modern development practices.
+          </p>
+          <div class="key-highlights">
+            <h5>Key Highlights:</h5>
+            <div class="highlights-grid">
+              <div class="highlight-item">
+                <i data-lucide="rocket"></i>
+                <span>Worked on innovative software projects</span>
+              </div>
+              <div class="highlight-item">
+                <i data-lucide="users"></i>
+                <span>Collaborated with cross-functional teams</span>
+              </div>
+              <div class="highlight-item">
+                <i data-lucide="trending-up"></i>
+                <span>Implemented modern development practices</span>
+              </div>
+              <div class="highlight-item">
+                <i data-lucide="puzzle"></i>
+                <span>Enhanced problem-solving skills</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="experience-card">
+          <div class="experience-header">
+            <div class="experience-info">
+              <h3>Software Developer</h3>
+              <h4>Fleming Embedded and Software Solutions</h4>
+            </div>
+            <div class="experience-meta">
+              <span class="employment-type">Full-time</span>
+              <span class="time-period">2 Years</span>
+              <span class="location">
+                <i data-lucide="map-pin"></i>
+                India
+              </span>
+            </div>
+          </div>
+          <p class="experience-description">
+            Gained extensive knowledge in programming and embedded systems development. This role was instrumental in building my programming foundation.
+          </p>
+          <div class="key-highlights">
+            <h5>Key Highlights:</h5>
+            <div class="highlights-grid">
+              <div class="highlight-item">
+                <i data-lucide="code"></i>
+                <span>Software programming fundamentals</span>
+              </div>
+              <div class="highlight-item">
+                <i data-lucide="link"></i>
+                <span>Hardware-software integration</span>
+              </div>
+              <div class="highlight-item">
+                <i data-lucide="file-text"></i>
+                <span>Technical documentation and testing</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="projects-section">
+    <div class="projects-container">
+      <div class="section-header">
+        <span class="section-label">
+          <i data-lucide="folder"></i>
+          Projects
+        </span>
+        <h2 class="section-title">Project Portfolio Highlights</h2>
+        <p class="section-description">A selection of key projects that showcase the breadth and depth of my technical expertise</p>
+      </div>
+
+      <div class="project-categories">
+        <div class="project-category">
+          <div class="category-image">
+            <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=400&h=300&q=80" alt="AI Projects">
+            <div class="category-overlay">
+              <span class="category-badge">80+ Projects</span>
+            </div>
+          </div>
+          <h3>Machine Learning</h3>
+          <p>80+ ML projects covering computer vision, NLP, and deep learning. Each project strengthened my expertise and confidence in tackling any AI challenge.</p>
+        </div>
+
+        <div class="project-category">
+          <div class="category-image">
+            <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=400&h=300&q=80" alt="Game Development">
+            <div class="category-overlay">
+              <span class="category-badge">Full Game</span>
+            </div>
+          </div>
+          <h3>Game Development</h3>
+          <p>Custom game built from scratch, implementing user interaction, and engaging gameplay using modern development frameworks.</p>
+        </div>
+
+        <div class="project-category">
+          <div class="category-image">
+            <img src="https://images.unsplash.com/photo-1518432031352-d6fc5c10da5a?auto=format&fit=crop&w=400&h=300&q=80" alt="Neural Networks">
+            <div class="category-overlay">
+              <span class="category-badge">Multiple Architectures</span>
+            </div>
+          </div>
+          <h3>Neural Network Architectures</h3>
+          <p>Explored and implemented various neural network architectures including CNNs, RNNs, and Transformers for different AI applications.</p>
+        </div>
+      </div>
+
+      <div class="confidence-quote">
+        <h3>"Practice Makes Everything Possible"</h3>
+        <p>Through these 80+ projects during my time at Fleming, I've developed the confidence to take on any challenge. When clients ask if I can work with a specific framework or technology, my answer is always the same: <strong>"Yes, I can - because I've learned that with dedication and practice, any technology can be mastered."</strong></p>
+      </div>
+
+      <div class="projects-stats-section">
+        <div class="stats-header">
+          <span class="section-label">
+            <i data-lucide="cpu"></i>
+            AI & Development Projects
+          </span>
+          <h3>From 80+ Projects to <span class="gradient-text">Unlimited Confidence</span></h3>
+          <p>Through intensive practice and hands-on experience, I've built expertise that allows me to confidently tackle any framework or technology. <strong>"Can you do this in X framework?" - My answer: "Absolutely, I can."</strong></p>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-icon">
+              <i data-lucide="brain-circuit"></i>
+            </div>
+            <h4>80+</h4>
+            <p>AI/ML Projects</p>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon">
+              <i data-lucide="trending-up"></i>
+            </div>
+            <h4>2</h4>
+            <p>Years Experience</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="featured-project">
+        <div class="featured-header">
+          <span class="featured-badge">
+            <i data-lucide="star"></i>
+            Featured Project
+          </span>
+          <h3>My Proudest Achievement</h3>
+        </div>
+
+        <div class="featured-content">
+          <div class="featured-image">
+            <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=600&h=400&q=80" alt="GAN Speech Synthesizer">
+            <div class="project-type-badge">AI/ML</div>
+          </div>
+          
+          <div class="featured-details">
+            <div class="project-title">
+              <i data-lucide="mic"></i>
+              <h4>GAN-Based Emotional Speech Synthesizer</h4>
+            </div>
+            <p>My most ambitious ML project - a Generative Adversarial Network that synthesizes speech with emotional context. This project combines deep learning, audio processing, and emotion recognition to create natural-sounding speech with various emotional tones.</p>
+            
+            <div class="tech-stack">
+              <span class="tech-tag">GAN</span>
+              <span class="tech-tag">Deep Learning</span>
+              <span class="tech-tag">Audio Processing</span>
+              <span class="tech-tag">PyTorch</span>
+              <span class="tech-tag">Speech Synthesis</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="skills-section">
+    <div class="skills-container">
+      <div class="section-header">
+        <span class="section-label">
+          <i data-lucide="settings"></i>
+          Skills & Expertise
+        </span>
+        <h2 class="section-title">Technical Proficiency</h2>
+        <p class="section-description">A comprehensive skill set developed through hands-on experience and continuous learning in software development.</p>
+      </div>
+
+      <div class="technical-skills">
+        <h3>Core Technologies & Frameworks</h3>
+        <div class="skills-grid">
+          <div class="skill-category">
+            <div class="category-header">
+              <i data-lucide="globe"></i>
+              <h4>Web Development</h4>
+            </div>
+            <div class="skills-list">
+              <span class="skill-tag featured">MERN Stack</span>
+              <span class="skill-tag">MongoDB</span>
+              <span class="skill-tag">Express.js</span>
+              <span class="skill-tag">React</span>
+              <span class="skill-tag">Node.js</span>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <div class="category-header">
+              <i data-lucide="brain"></i>
+              <h4>AI & Machine Learning</h4>
+            </div>
+            <div class="skills-list">
+              <span class="skill-tag featured">ML/DL</span>
+              <span class="skill-tag">TensorFlow</span>
+              <span class="skill-tag">PyTorch</span>
+              <span class="skill-tag">Scikit-learn</span>
+              <span class="skill-tag">OpenCV</span>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <div class="category-header">
+              <i data-lucide="smartphone"></i>
+              <h4>Mobile Development</h4>
+            </div>
+            <div class="skills-list">
+              <span class="skill-tag featured">Flutter</span>
+              <span class="skill-tag">Kotlin</span>
+            </div>
+          </div>
+
+
+          <div class="skill-category">
+            <div class="category-header">
+              <i data-lucide="database"></i>
+              <h4>Database & Storage</h4>
+            </div>
+            <div class="skills-list">
+              <span class="skill-tag featured">Firebase</span>
+              <span class="skill-tag">SQL</span>
+              <span class="skill-tag">MySQL</span>
+              <span class="skill-tag">SQLite</span>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <div class="category-header">
+              <i data-lucide="message-square"></i>
+              <h4>AI</h4>
+            </div>
+            <div class="skills-list">
+              <span class="skill-tag featured">AI Prompting</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="soft-skills">
+        <div class="soft-skills-header">
+          <h3>Soft Skills & Personal Attributes</h3>
+          <p>Essential qualities that complement technical expertise for successful project delivery.</p>
+        </div>
+        
+        <div class="soft-skills-grid">
+          <div class="soft-skill-tag">
+            <i data-lucide="lightbulb"></i>
+            <span>Problem Solving</span>
+          </div>
+          <div class="soft-skill-tag">
+            <i data-lucide="target"></i>
+            <span>Critical Thinking</span>
+          </div>
+          <div class="soft-skill-tag">
+            <i data-lucide="users"></i>
+            <span>Team Collaboration</span>
+          </div>
+          <div class="soft-skill-tag">
+            <i data-lucide="clipboard-list"></i>
+            <span>Project Management</span>
+          </div>
+          <div class="soft-skill-tag">
+            <i data-lucide="message-circle"></i>
+            <span>Client Communication</span>
+          </div>
+          <div class="soft-skill-tag">
+            <i data-lucide="book-open"></i>
+            <span>Continuous Learning</span>
+          </div>
+          <div class="soft-skill-tag">
+            <i data-lucide="refresh-cw"></i>
+            <span>Adaptability</span>
+          </div>
+          <div class="soft-skill-tag">
+            <i data-lucide="clock"></i>
+            <span>Time Management</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact" class="footer-section">
+    <div class="footer-container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <h3>Leo Paulose</h3>
+          <p>Passionate software developer dedicated to creating innovative solutions and continuous learning.</p>
+        </div>
+
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Get In Touch</h4>
+          <div class="contact-info">
+            <div class="contact-item">
+              <i data-lucide="mail"></i>
+              <span>leopaulose.works@gmail.com</span>
+            </div>
+            <div class="contact-item">
+              <i data-lucide="phone"></i>
+              <span>+91 8136949139</span>
+            </div>
+            <div class="contact-item">
+              <i data-lucide="map-pin"></i>
+              <span>India</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-bottom-left">
+          <p>&copy; 2025 Leo Paulose. All rights reserved.</p>
+        </div>
+       
+      </div>
+    </div>
+  </footer>
+   <div class="scroll-to-top" onclick="scrollToTop()">
+    <i data-lucide="arrow-up"></i>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
+
